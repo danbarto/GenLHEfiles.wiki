@@ -1,4 +1,10 @@
 How to do validation of MCM requests with split-up jobs:
+
+Clone this repository:
+```
+git clone https://github.com/danbarto/GenLHEfiles.git
+```
+
 Make sure you have a valid proxy, then go to
 ```
 cd GridpackWorkflow/test/scripts
