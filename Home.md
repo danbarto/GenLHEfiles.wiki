@@ -18,3 +18,8 @@ Submit your jobs to condor using (again example for SUS-RunIIFall17wmLHEGS-00012
 python submitLHEPythiaCondorJob.py TTZJetsToQQ_5f_NLO --in-file=/hadoop/cms/store/user/dspitzba/Gridpacks/TTZJetsToQQ_5f_NLO_tarball.tar.xz --fragment=fragments/SUS-RunIIFall17wmLHEGS-00012-fragment.py --nevents=50 --njobs=3
 ```
 For 25000 events splitting up into 25-50 jobs with 500-1000 events each should work.
+
+To get the results, do
+```
+python harvestResults.py --logDir logs/TTZJetsToQQ_5f_NLO   
+```
